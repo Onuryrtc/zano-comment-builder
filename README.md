@@ -1,2 +1,3 @@
-# zano-comment-builder
-Build and encode clean transaction comments for Zano payments.
+# Zano Comment Builder
+
+Prepare and URL-encode transaction comments for Zano payment links.

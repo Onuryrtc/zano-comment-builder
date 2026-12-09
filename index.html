@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zano Comment Builder</title>
+<style>
+body{margin:0;background:#18181b;color:#f4f4f5;font-family:system-ui;padding:20px}
+.box{max-width:480px;margin:auto;background:#27272a;padding:24px;border-radius:14px}
+h1{color:#d4d4d8;margin-top:0}
+textarea{width:100%;height:100px;padding:12px;border-radius:10px;border:1px solid #3f3f46;background:#18181b;color:#fff;resize:vertical}
+button{width:100%;margin-top:12px;padding:12px;background:#52525b;color:#fff;border:none;border-radius:10px;cursor:pointer}
+.out{margin-top:12px;padding:12px;background:#18181b;border-radius:10px;word-break:break-all;font-size:13px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Comment Builder</h1>
+<textarea id="txt" placeholder="Invoice #42 / Coffee tip / Thanks!"></textarea>
+<button onclick="encode()">Encode for Link</button>
+<div class="out" id="out"></div>
+</div>
+<script>
+function encode(){
+  const t = document.getElementById('txt').value.trim();
+  document.getElementById('out').textContent = t ? encodeURIComponent(t) : 'Enter a comment';
+}
+</script>
+</body>
+</html>
